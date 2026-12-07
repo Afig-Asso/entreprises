@@ -17250,3 +17250,14 @@
   Application-domain: [Médical/Biologique]
   Jobs: https://radiomics.bio/
   Keywords: [radiomique, imagerie médicale, oncologie, essais cliniques]
+
+
+- Name: 3DVue
+  Description: logiciel en ligne de configurateur de produits 3D pour l'e-commerce, avec réalité augmentée et génération d'images produit. Configurateurs sur mesure également.
+  url: https://www.3dvue.fr
+  Place:
+    - City: Cournonterral (près de Montpellier)
+      Coordinates: [43.55, 3.7167]
+  Scientific-domain: [Rendu temps réel/Moteurs 3D, Modélisation]
+  Application-domain: [Commerce/Marketing/Publicité
+  Keywords: [e-commerce, configurateur 3D, web 3D, réalité augmentée, visualiseur 3D, rendu produit]
